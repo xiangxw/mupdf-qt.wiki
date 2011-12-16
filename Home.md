@@ -1,5 +1,4 @@
-mupdf-qt is a Qt interface for popular PDF library Mupdf.
-
+mupdf-qt is a Qt interface for popular PDF library Mupdf.  
 If you are interested in this project and want to help, please contact xiangxw5689@126.com
 
 * [[Comparison of Mupdf and Other PDF Rendering Libraries]]
