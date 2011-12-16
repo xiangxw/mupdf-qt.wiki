@@ -5,3 +5,4 @@
 * A more detailed file example: http://gnupdf.org/Introduction_to_PDF
 * PDF Reference: http://wwwimages.adobe.com/www.adobe.com/content/dam/Adobe/en/devnet/pdf/pdfs/pdf_reference_1-7.pdf. Recommended chapters to read: "2. Overview", "3.4 File Structure", "4.1 Graphics Objects" that lists the PDF commands.
 * PDF Knowledge From gnupdf: http://www.gnupdf.org/Category:PDF
+* Portable Document Format: An Introduction for Programmers: http://www.mactech.com/articles/mactech/Vol.15/15.09/PDFIntro/index.html
