@@ -4,7 +4,7 @@ If you are interested in this project and want to help, please contact xiangxw56
 
 * [[Comparison of Mupdf and Other PDF Rendering Libraries]]
 * Tools: QMake, Doxygen
-* Coding Style: http://wiki.qt-project.org/Coding_Style
-* API Design Principles: http://wiki.qt-project.org/API_Design_Principles
+* [Coding Style](http://wiki.qt-project.org/Coding_Style)
+* [API Design Principles](http://wiki.qt-project.org/API_Design_Principles)
 * [[Compile Mupdf on Ubuntu]]
 * [[Additional Resources]]
