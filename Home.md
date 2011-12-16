@@ -12,6 +12,7 @@ If you are interested in this project and want to help, please contact xiangxw56
 
 mupdf-qt提供mupdf的Qt接口。  
 如果你对这个项目感兴趣，可以直接联系我，邮箱：xiangxw5689@126.com。
+
 * [[Mupdf和其他PDF渲染库的比较]]
 * [[在Ubuntu上编译Mupdf]]
 * 开发工具：QMake, Doxygen
