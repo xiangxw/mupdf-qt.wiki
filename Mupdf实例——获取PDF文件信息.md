@@ -1,5 +1,6 @@
 mupdf-qt/mupdf_example/showinfo/main.c
 
+```c
 	/**
 	 * @file main.c
 	 * @brief show infomation of a PDF file
@@ -77,3 +78,4 @@ mupdf-qt/mupdf_example/showinfo/main.c
 		pdf_free_xref(xref);
 		return 0;
 	}
+```

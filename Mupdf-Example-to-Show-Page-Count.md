@@ -1,5 +1,6 @@
 mupdf-qt/mupdf_example/simple/main.c
 
+```c
 	/**
 	 * @file main.c
 	 * @brief print page count of a pdf file
@@ -48,3 +49,4 @@ mupdf-qt/mupdf_example/simple/main.c
 
 		return 0;
 	}
+```
