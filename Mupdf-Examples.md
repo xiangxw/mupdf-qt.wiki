@@ -1,1 +1,1 @@
-[[Mupdf-Example-to-Show-Page-Count.md]]
+[[Mupdf Example to Show Page Count]]

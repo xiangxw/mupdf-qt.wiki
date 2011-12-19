@@ -6,6 +6,7 @@ If you are interested in this project and want to help, please contact xiangxw56
 * Developing Tools: CMake, Doxygen
 * [Coding Style](http://wiki.qt-project.org/Coding_Style)
 * [API Design Principles](http://wiki.qt-project.org/API_Design_Principles)
+* [[Mupdf Examples]]
 * [[Additional Resources]]
 
 ***
@@ -18,4 +19,5 @@ mupdf-qt提供mupdf的Qt接口。
 * 开发工具：CMake, Doxygen
 * [代码风格](http://wiki.qt-project.org/Coding_Style)
 * [API设计原则](http://wiki.qt-project.org/API_Design_Principles)
+* [[Mupdf实例]]
 * [[其他资料]]
