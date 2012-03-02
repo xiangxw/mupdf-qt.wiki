@@ -6,6 +6,7 @@ API coding
 * Vim plugin
 * Paper Citation plugin
 * Note plugin
+* Cloud sync plugin
 * Others if you want
 
 ***
@@ -18,4 +19,5 @@ API实现
 * Vim插件
 * 论文引用插件
 * 笔记插件
+* 云同步插件
 * 其他你想要的插件
