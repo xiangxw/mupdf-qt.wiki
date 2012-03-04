@@ -1,6 +1,6 @@
 ### mupdf-qt API
-API designing  
-API coding
+* API designing  
+* API coding
 
 ### A PDF reader which allow others to write plugins
 * Vim plugin
@@ -13,8 +13,8 @@ API coding
 ***
 
 ### mupdf-qt API
-API设计  
-API实现
+* API设计  
+* API实现
 
 ### 一个允许编写插件的PDF阅读器
 * Vim插件
