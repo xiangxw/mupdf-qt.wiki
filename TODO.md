@@ -7,6 +7,7 @@ API coding
 * Paper Citation plugin
 * Note plugin
 * Cloud sync plugin
+* Word count plugin
 * Others if you want
 
 ***
@@ -20,4 +21,5 @@ API实现
 * 论文引用插件
 * 笔记插件
 * 云同步插件
+* 字数统计插件
 * 其他你想要的插件
