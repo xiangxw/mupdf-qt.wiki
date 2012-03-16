@@ -8,7 +8,7 @@ Compile mupdf from source will need several third party libraries: freetype2, jb
 
 Make sure build-essential, pkg-config, libx11-dev and libxext-dev are installed.
 
-	sudo apt-get install build-essential libx11-dev libxext-dev
+	sudo apt-get install build-essential pkg-config libx11-dev libxext-dev
 
 #### Compile and install
 
