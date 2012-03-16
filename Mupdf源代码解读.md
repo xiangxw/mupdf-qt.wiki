@@ -1,4 +1,4 @@
-### structs
+### 结构体
 * fz_pixmap
 ```C
 /*
