@@ -4,7 +4,7 @@
 #### 安装第三方库
 编译Mupdf需要安装以下库：freetype2, jbig2dec, libjpeg, openjpeg和zlib(MuPDF源代码包中的README中有说到)，我用的是Ubuntu 11.10
 
-	sudo apt-get install libfreetype6-dev libjbig2dec0-dev libjpeg8-dev libopenjpeg-dev zlib1g-dev
+	sudo apt-get install libfreetype6-dev libjbig2dec0-dev libjpeg62-dev libopenjpeg-dev zlib1g-dev
 
 还要确保已经安装X11的库libx11-dev 和 libxext-dev
 
