@@ -1,4 +1,43 @@
 ### 结构体
+* pdf_xref
+```C
+struct pdf_xref_s
+{
+	fz_stream *file;
+	int version;
+	int startxref;
+	int file_size;
+	pdf_crypt *crypt;
+	fz_obj *trailer;
+
+	int len;
+	pdf_xref_entry *table;
+
+	int page_len;
+	int page_cap;
+	fz_obj **page_objs;
+	fz_obj **page_refs;
+
+	struct pdf_store_s *store;
+
+	char scratch[65536];
+};
+```
+
+* fz_page
+```C
+struct pdf_page_s
+{
+	fz_rect mediabox;
+	int rotate;
+	int transparency;
+	fz_obj *resources;
+	fz_buffer *contents;
+	pdf_link *links;
+	pdf_annot *annots;
+};
+```
+
 * fz_pixmap
 ```C
 /*
