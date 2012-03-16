@@ -3,7 +3,7 @@ If you are interested in this project and want to help, please contact xiangxw56
 
 * [[Comparison of Mupdf and Other PDF Rendering Libraries]]
 * [[Compile Mupdf on Ubuntu]]
-* Developing Tools: CMake, Doxygen
+* Developing Tools: [CMake(Build Qt with CMake)](http://qt-project.org/quarterly/view/using_cmake_to_build_qt_projects), Doxygen
 * [Coding Style](http://wiki.qt-project.org/Coding_Style)
 * [API Design Principles](http://wiki.qt-project.org/API_Design_Principles)
 * [[Things about Mupdf source code]]
@@ -18,7 +18,7 @@ mupdf-qt提供mupdf的Qt接口。
 
 * [[Mupdf和其他PDF渲染库的比较]]
 * [[在Ubuntu上编译Mupdf]]
-* 开发工具：CMake, Doxygen
+* 开发工具：[CMake(用CMake编译Qt程序)](http://qt-project.org/quarterly/view/using_cmake_to_build_qt_projects), Doxygen
 * [代码风格](http://wiki.qt-project.org/Coding_Style)
 * [API设计原则](http://wiki.qt-project.org/API_Design_Principles)
 * [[Mupdf源代码解读]]
