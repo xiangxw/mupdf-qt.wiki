@@ -59,4 +59,7 @@ struct fz_pixmap_s
 ```
 
 ### others
-* CTM: The transformation from user space to device space is defined by the current transformation matrix (CTM). (From pdf_reference_1-7.pdf P201)
+* CTM  
+The transformation from user space to device space is defined by the current transformation matrix (CTM). (From pdf_reference_1-7.pdf P201)
+* DPI  
+dots(pixels) per inch, default value 72
