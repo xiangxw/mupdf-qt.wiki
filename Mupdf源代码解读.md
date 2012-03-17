@@ -58,5 +58,8 @@ struct fz_pixmap_s
 };
 ```
 
-### others
-* CTM: 当前转换矩阵。用来定义用户空间到设备空间的转换，例如可以用做PDF页面的绽放。(取自pdf_reference_1-7.pdf第201页)
+### 其他
+* CTM  
+当前转换矩阵。用来定义用户空间到设备空间的转换，例如可以用做PDF页面的绽放。(取自pdf_reference_1-7.pdf第201页)
+* DPI  
+dots(pixels) per inch, 默认为72
