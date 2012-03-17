@@ -48,7 +48,7 @@ struct pdf_page_s
 struct fz_pixmap_s
 {
 	int refs;
-	int x, y, w/* width */, h/* height */, n/* n components per pixel, normally 4 for rgbr */;
+	int x, y, w/* width */, h/* height */, n/* n components per pixel, normally 4 for rgba */;
 	fz_pixmap *mask; /* explicit soft/image mask */
 	int interpolate;
 	int xres, yres;
