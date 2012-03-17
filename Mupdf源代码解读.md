@@ -48,12 +48,12 @@ struct pdf_page_s
 struct fz_pixmap_s
 {
 	int refs;
-	int x, y, w/* width */, h/* height */, n/* n components per pixel */;
+	int x, y, w/* 宽度 */, h/* 高度 */, n/* 通道数，rgba为4通道 */;
 	fz_pixmap *mask; /* explicit soft/image mask */
 	int interpolate;
 	int xres, yres;
 	fz_colorspace *colorspace;
-	unsigned char *samples; /* pixmap data */
+	unsigned char *samples; /* 数据 */
 	int free_samples;
 };
 ```
