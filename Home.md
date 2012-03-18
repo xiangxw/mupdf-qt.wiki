@@ -3,10 +3,11 @@ If you are interested in this project and want to help, please contact xiangxw56
 
 * [[Comparison of Mupdf and Other PDF Rendering Libraries]]
 * [[Compile Mupdf on Ubuntu]]
+* [[Things about Mupdf source code]]
+* [[Things about PDF file]]
 * Developing Tools: [CMake(Build Qt with CMake)](http://qt-project.org/quarterly/view/using_cmake_to_build_qt_projects), Doxygen
 * [Coding Style](http://wiki.qt-project.org/Coding_Style)
 * [API Design Principles](http://wiki.qt-project.org/API_Design_Principles)
-* [[Things about Mupdf source code]]
 * Mupdf Examples: see directory mupdf_example in mupdf-qt source code
 * [[Additional Resources]]
 * [[TODO]]
@@ -18,10 +19,11 @@ mupdf-qt提供mupdf的Qt接口。
 
 * [[Mupdf和其他PDF渲染库的比较]]
 * [[在Ubuntu上编译Mupdf]]
+* [[Mupdf源代码解读]]
+* [[PDF格式解读]]
 * 开发工具：[CMake(用CMake编译Qt程序)](http://qt-project.org/quarterly/view/using_cmake_to_build_qt_projects), Doxygen
 * [代码风格](http://wiki.qt-project.org/Coding_Style)
 * [API设计原则](http://wiki.qt-project.org/API_Design_Principles)
-* [[Mupdf源代码解读]]
 * Mupdf实例：见源代码中的mupdf_example目录
 * [[其他资料]]
 * [[TODO]]
