@@ -55,7 +55,7 @@ struct fz_pixmap_s
 	int interpolate;
 	int xres, yres;
 	fz_colorspace *colorspace;
-	unsigned char *samples; /* pixmap data */
+	unsigned char *samples; /* pixmap data, size: w * h * 4, format rgba */
 	int free_samples;
 };
 ```
