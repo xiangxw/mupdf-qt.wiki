@@ -55,7 +55,7 @@ struct fz_pixmap_s
 	int interpolate;
 	int xres, yres;
 	fz_colorspace *colorspace;
-	unsigned char *samples; /* 数据 */
+	unsigned char *samples; /* 图像数据，大小为w * h * 4，格式为rgba */
 	int free_samples;
 };
 ```
