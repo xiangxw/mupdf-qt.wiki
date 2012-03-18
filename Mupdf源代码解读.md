@@ -59,7 +59,7 @@ struct fz_pixmap_s
 	int free_samples;
 };
 ```
-[Premultiplied Alpha讲解](http://rintarou.dyndns.org/2010/04/27/premultiplied-alpha/)
+参见：[Premultiplied Alpha](http://rintarou.dyndns.org/2010/04/27/premultiplied-alpha/)
 ### fz_matrix
 ---  
 ```C
