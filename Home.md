@@ -10,7 +10,6 @@ If you are interested in this project and want to help, please contact xiangxw56
 * [API Design Principles](http://wiki.qt-project.org/API_Design_Principles)
 * Mupdf Examples: see directory mupdf_example in mupdf-qt source code
 * [[Additional Resources]]
-* [[TODO]]
 
 ***
 
@@ -26,4 +25,3 @@ mupdf-qt提供mupdf的Qt接口。
 * [API设计原则](http://wiki.qt-project.org/API_Design_Principles)
 * Mupdf实例：见源代码中的mupdf_example目录
 * [[其他资料]]
-* [[TODO]]
