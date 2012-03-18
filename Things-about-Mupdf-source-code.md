@@ -59,3 +59,12 @@ struct fz_pixmap_s
 	int free_samples;
 };
 ```
+### fz_matrix
+---  
+```C
+struct fz_matrix_s
+{
+	float a, b, c, d, e, f;
+};
+```
+(*see CTM from [[Things about PDF file]]*)
