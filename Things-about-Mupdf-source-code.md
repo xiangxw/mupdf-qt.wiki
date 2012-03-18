@@ -1,5 +1,5 @@
-### structs
-* pdf_xref
+### pdf_xref  
+---  
 ```C
 struct pdf_xref_s
 {
@@ -24,7 +24,8 @@ struct pdf_xref_s
 };
 ```
 
-* fz_page
+### fz_page  
+---  
 ```C
 struct pdf_page_s
 {
@@ -38,7 +39,8 @@ struct pdf_page_s
 };
 ```
 
-* fz_pixmap
+### fz_pixmap  
+---  
 ```C
 /*
  * Pixmaps have n components per pixel. the last is always alpha.
