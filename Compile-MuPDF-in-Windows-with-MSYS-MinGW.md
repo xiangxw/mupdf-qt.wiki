@@ -20,7 +20,7 @@ execute `make`
 
      `make BUILD=debug NOX11=yes`
 
-For release, just change "debug" to "release". NOX11 is necessary since X11 headers are not available is Windows. Note that this will not build the examples packaged with
+For release, just change "debug" to "release". NOX11 is necessary since X11 headers are not available in Windows. Note that this will not build the "app" packaged with the MuPDF source.
 
 #### That's it!
 The ".a" binaries are available inside the "build" folder.
