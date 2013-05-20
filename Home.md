@@ -10,6 +10,7 @@ If you are interested in this project and want to help, please contact xiangxw56
 * [API Design Principles](http://wiki.qt-project.org/API_Design_Principles)
 * Mupdf Examples: see directory mupdf_example in mupdf-qt source code
 * [[Additional Resources]]
+* [[Compile MuPDF in Windows with MSYS MinGW]]
 
 ***
 
