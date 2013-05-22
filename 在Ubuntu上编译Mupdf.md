@@ -1,16 +1,25 @@
 #### 下载源代码
-从 http://code.google.com/p/mupdf/downloads/list 下载源代码，例如：mupdf-0.9-source.tar.gz
+从 http://code.google.com/p/mupdf/downloads/list 下载源代码，例如：mupdf-1.2-source.zip.
 
 #### 安装第三方库
-编译Mupdf需要安装以下库：freetype2, jbig2dec, libjpeg, openjpeg和zlib(MuPDF源代码包中的README中有说到)，我用的是Ubuntu 11.10
-
-	sudo apt-get install libfreetype6-dev libjbig2dec0-dev libjpeg62-dev libopenjpeg-dev zlib1g-dev
+第三方库已经包含在源代码的thirdparty目录下
 
 还要确保已经安装build-essential, pkg-config, libx11-dev和libxext-dev
 
 	sudo apt-get install build-essential pkg-config libx11-dev libxext-dev
 
-#### 编译、安装
+#### 编译
 
 	make
-	sudo make prefix=/usr/local/mupdf install
+
+or
+
+	make build=release
+
+#### 安装
+
+	sudo make prefix=/usr install
+
+or
+
+	sudo make build=release prefix=/usr install
