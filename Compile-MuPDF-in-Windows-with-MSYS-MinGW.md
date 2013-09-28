@@ -18,7 +18,7 @@ Open MinGW Shell (Start Menu -> All Programs -> MinGW -> MinGW Shell) then `cd` 
 
 execute `make`
 
-     `make BUILD=debug NOX11=yes`
+     `make build=debug NOX11=yes`
 
 For release, just change "debug" to "release". NOX11 is necessary since X11 headers are not available in Windows. Note that this will not build the "app" packaged with the MuPDF source.
 
