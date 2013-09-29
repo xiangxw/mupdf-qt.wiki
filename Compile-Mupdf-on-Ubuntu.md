@@ -1,5 +1,5 @@
 #### Download source
-You can download the mupdf library source from http://code.google.com/p/mupdf/downloads/list. For example, mupdf-1.2-source.zip.
+You can download the mupdf library source from http://code.google.com/p/mupdf/downloads/list. For example, mupdf-1.3-source.zip.
 
 #### Third party libraries
 Third party libraries are already included in thirdparty directory.
