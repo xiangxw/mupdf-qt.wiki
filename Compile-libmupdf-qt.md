@@ -15,6 +15,9 @@ Create a build directory and run CMake:
 	cd build
 	cmake ..
 
+_**Warning:**_ For Linux users, you should install freetype dev package first. For example, on Ubuntu:
+``` sudo apt-get install libfreetype6-dev ```
+
 _**Warning:**_ For Windows users, maybe you should add Qt(directory contains qmake.exe) to PATH.
 
 _**Warning:**_ For Windows users using MSYS-MinGW, maybe you should try ```cmake -G "MSYS Makefile" ..``` or ```cmake -G "MinGW Makefiles"```.
