@@ -5,6 +5,7 @@ For example, mupdf-1.3-source.zip.
 Then unzip it and place it in mupdf-qt source directory. Build it with gcc, mingw or VS!
 
 _**Warning:**_ With mupdf-1.3-souce.zip, you should do some changes first.See http://git.ghostscript.com/?p=mupdf.git;a=commitdiff;h=a9c8633ee803201bac4907b9f633a56c32051675.
+
 _**See Also:**_ [[Compile MuPDF in Windows with MSYS MinGW]]
 
 #### Run CMake
