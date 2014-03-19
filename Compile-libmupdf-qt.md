@@ -29,7 +29,7 @@ _**Warning:**_ For Windows users, if you encounter error like:
 	For MinGW make to work correctly sh.exe must NOT be in your path.
 	Run cmake from a shell that does not have sh.exe in your PATH.	
 
-delete cmake first and then rename C:/Program Files/Git/bin/sh.exe while run cmake again.
+delete cmake cache first and then rename C:/Program Files/Git/bin/sh.exe while run cmake again.
 
 #### Run Make
 Finally, run command:
