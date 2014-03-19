@@ -20,7 +20,7 @@ _**Warning:**_ For Linux users, you should install freetype dev package first. F
 
 _**Warning:**_ For Windows users, maybe you should add Qt(directory contains qmake.exe) to PATH.
 
-_**Warning:**_ For Windows users using MSYS-MinGW, maybe you should try ```cmake -G "MSYS Makefile" ..``` or ```cmake -G "MinGW Makefiles"```.
+_**Warning:**_ For Windows users using MSYS-MinGW, maybe you should try ```cmake -G "MSYS Makefile" ..``` or ```cmake -G "MinGW Makefiles" ..```.
 
 _**Warning:**_ For Windows users, if you encounter error like:
 
