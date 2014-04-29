@@ -1,7 +1,7 @@
 #### Install tools and thirdparty libraries
 You should install some tools and thirdparty libraries. For Ubuntu users, you can use the following command(similar for other Linux users):
 
-    sudo apt-get install build-essential pkg-config cmake libx11-dev libxext-dev libfreetype6-dev
+    sudo apt-get install build-essential pkg-config cmake qtbase5-dev qt5-default libfreetype6-dev
 
 #### Clone source code
 
