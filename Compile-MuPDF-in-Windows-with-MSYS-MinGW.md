@@ -1,10 +1,10 @@
 #### Installing MSYS/MinGW 
-Install MSYS and MinGW (http://www.mingw.org/wiki/Getting_Started). Using the Graphical User Interface Installer, [mingw-get-install](https://sourceforge.net/projects/mingw/files/Installer/mingw-get-inst/), is recommended. During installation, "checking/ticking" the following is recommended:
+Install MSYS and MinGW (http://www.mingw.org/wiki/Getting_Started). Using the Graphical User Interface Installer, [mingw-get-setup.exe](http://sourceforge.net/projects/mingw/files/Installer/mingw-get-setup.exe/download), is recommended. During installation, "checking/ticking" the following in "Basic Setup" is recommended:
 
-1. C Compiler
-2. C++ Compiler
-3. MSYS Basic System
-4. MinGW Developer Toolkit
+1. mingw32-base
+2. mingw32-gcc-g++
+3. msys-base
+4. mingw-developer-toolkit
 
 For reference, this [link](http://www.multigesture.net/articles/how-to-install-mingw-msys-and-eclipse-on-windows/) shows how to install MSYS/MinGW with "images" included.
 
