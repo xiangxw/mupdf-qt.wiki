@@ -6,13 +6,13 @@ Install MSYS and MinGW (http://www.mingw.org/wiki/Getting_Started). Using the Gr
 3. msys-base
 4. mingw-developer-toolkit
 
-For reference, this [link](http://www.multigesture.net/articles/how-to-install-mingw-msys-and-eclipse-on-windows/) shows how to install MSYS/MinGW with "images" included.
+Add C:\MinGW\bin; to your PATH system variables (at the beginning).
 
 #### Download MuPDF Source
 Download the source(such as mupdf-1.4-source.tar.gz) from [http://mupdf.com/downloads/](http://mupdf.com/downloads/). Then extract it.
 
 #### Building MuPDF
-Open MinGW Shell (Start Menu -> All Programs -> MinGW -> MinGW Shell) then `cd` to MuPDF source directory
+Open MinGW Shell (C:\MinGW\msys\1.0\msys.bat) then `cd` to MuPDF source directory
 
      `cd path/to/mupdf/source`
 
