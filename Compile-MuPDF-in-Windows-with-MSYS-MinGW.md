@@ -6,7 +6,7 @@ Install MSYS and MinGW (http://www.mingw.org/wiki/Getting_Started). Using the Gr
 3. msys-base
 4. mingw-developer-toolkit
 
-Add C:\MinGW\bin; to your PATH system variables (at the beginning).
+Add C:\MinGW\bin;C:\MinGW\msys\1.0\bin; to your PATH system variables (at the beginning).
 
 #### Download MuPDF Source
 Download the source(such as mupdf-1.4-source.tar.gz) from [http://mupdf.com/downloads/](http://mupdf.com/downloads/). Then extract it.
